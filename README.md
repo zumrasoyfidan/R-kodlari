@@ -12,4 +12,4 @@ Bu depoda, Ankara Üniversitesi İstatistik Bölümü lisans eğitimim süresind
 
 ## 🛠️ Kullanılan Teknolojiler ve Kütüphaneler
 * **Dil:** R
-* **Temel Yapılar:*** **Temel Yapılar:** Fonksiyonlar (`function`), Döngüler (`for`, `while`), Koşullu İfadeler (`if`, `else`), Vektörler ve Mantıksal Filtreleme.
+* **Temel Yapılar:** Fonksiyonlar (`function`), Döngüler (`for`, `while`), Koşullu İfadeler (`if`, `else`), Vektörler ve Mantıksal Filtreleme.
